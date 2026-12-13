@@ -1,0 +1,58 @@
+@import '@fontsource/montserrat/latin-400.css';
+@import '@fontsource/montserrat/latin-500.css';
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 360px;
+  font-family: Montserrat, system-ui, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 7px 15px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.feedback-form input:hover,
+.feedback-form textarea:hover {
+  border-color: #2e2f42;
+}
+
+.feedback-form textarea {
+  height: 80px;
+  min-height: 80px;
+  resize: vertical;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #405edf;
+  font: inherit;
+  font-weight: 500;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: #4866e5;
+}

@@ -6,5 +6,36 @@
 
 body {
   margin: 0;
+  padding: 24px;
+  color: #2e2f42;
+  background-color: #fff;
   font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: #334ebd;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid #334ebd;
+  outline-offset: 3px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.task-links {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 24px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 24px;
 }
